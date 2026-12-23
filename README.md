@@ -6,4 +6,4 @@ Network engineer working on patching and upgrades across Palo Alto, Cisco and Ar
 
 **Background:** MS in Data Science & AI, LJMU
 
-**Weekly progress:** [learning-log](https://github.com/YOUR-USERNAME/learning-log)
+**Weekly progress:** [learning-log](https://github.com/kulottunga/learning-log)
